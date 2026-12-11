@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output (upload .exe to GitHub Releases instead of git commit)
+dist/
+
+# User downloaded image folders & local data
+20[0-9][0-9]-[0-1][0-9]-[0-3][0-9]/
+images_*/
+*.csv
+*.xls
+*.xlsx
+*.xlsm
+
+# Legacy temporary scripts (if any)
+download_images.mjs
+gui.ps1
+一键下载图片.bat
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

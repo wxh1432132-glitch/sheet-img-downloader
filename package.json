@@ -1,0 +1,53 @@
+{
+  "name": "sheet-img-downloader",
+  "productName": "表格图片批量下载器",
+  "version": "1.0.0",
+  "description": "一键批量下载 Excel (.xls/.xlsx) 和 CSV 表格中的所有图片链接",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable",
+    "build:dir": "electron-builder --win --dir"
+  },
+  "keywords": [
+    "excel",
+    "csv",
+    "image-downloader",
+    "batch-download",
+    "electron"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  },
+  "build": {
+    "appId": "com.sheetimg.downloader",
+    "productName": "表格图片批量下载器",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "portable": {
+      "artifactName": "${productName}-v${version}-Windows-x64.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}
